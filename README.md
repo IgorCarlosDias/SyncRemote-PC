@@ -8,12 +8,12 @@ Os arquivos ficam na página de **[Releases](https://github.com/IgorCarlosDias/S
 
 | Onde | Arquivo | Requisito |
 |---|---|---|
-| No computador | `GameLauncher-Setup-vX.Y.Z-win64.exe` | Windows 10 ou 11 (64 bits) |
-| No celular | `GameLauncher-vX.Y.Z-android.apk` | Android 7.0 ou superior |
+| No computador | `SyncRemote-PC-Setup-vX.Y.Z-win64.exe` | Windows 10 ou 11 (64 bits) |
+| No celular | `SyncRemote-PC-vX.Y.Z-android.apk` | Android 7.0 ou superior |
 
 ## Como começar
 
-1. Instale o `.exe` no computador e abra o GameLauncher.
+1. Instale o `.exe` no computador e abra o SyncRemote PC.
 2. Instale o `.apk` no celular (o Android vai pedir permissão para instalar apps desta fonte) e entre na sua conta.
 3. No PC, gere o código de pareamento de 6 dígitos e digite no app.
 
